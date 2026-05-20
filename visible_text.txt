@@ -1,0 +1,7 @@
+Offshore Wind Farm Development Simulator
+
+Learn the essentials of offshore wind development and bring your knowledge to life in our interactive wind farm simulator. From core concepts to hands-on design - your journey to renewable energy expertise starts here!
+
+Special thanks for the State of New York for its support in creating this project.
+
+Get Started
